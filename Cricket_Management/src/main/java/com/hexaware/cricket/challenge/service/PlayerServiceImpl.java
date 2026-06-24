@@ -76,5 +76,8 @@ public class PlayerServiceImpl implements IPlayerService{
 		repo.delete(player);
 		return "Player deleted successfully";
 	}
+	public String getTeamWithHighestMatches() {
+	    return repo.getTeamWithHighestMatches();
+	}
 
 }

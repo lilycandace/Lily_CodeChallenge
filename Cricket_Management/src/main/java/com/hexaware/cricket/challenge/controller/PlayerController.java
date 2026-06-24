@@ -48,6 +48,10 @@ public class PlayerController {
 	public String deletePlayer(@PathVariable Integer playerId) {
 		return service.deletePlayer(playerId);
 	}
+	@GetMapping("/team/highest-matches")
+	public String getTeamWithHighestMatches() {
+	    return service.getTeamWithHighestMatches();
+	}
 	
 
 }
