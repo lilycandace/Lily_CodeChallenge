@@ -1,0 +1,72 @@
+{
+  "players": [
+    {
+      "id": "1",
+      "playerId": 101,
+      "playerName": "Virat Kohli",
+      "jerseyNumber": 18,
+      "role": "Batsman",
+      "totalMatches": 274,
+      "teamName": "Royal Challengers Bengaluru",
+      "stateName": "Karnataka",
+      "description": "One of the best batsmen in modern cricket.",
+      "countryName": "Karnataka"
+    },
+    {
+      "id": "2",
+      "playerId": 102,
+      "playerName": "Rohit Sharma",
+      "jerseyNumber": 45,
+      "role": "Batsman",
+      "totalMatches": 255,
+      "teamName": "Mumbai Indians",
+      "stateName": "Maharashtra",
+      "description": "Indian captain and opening batsman."
+    },
+    {
+      "id": "3",
+      "playerId": 103,
+      "playerName": "Jasprit Bumrah",
+      "jerseyNumber": 93,
+      "role": "Bowler",
+      "totalMatches": 155,
+      "teamName": "Mumbai Indians",
+      "stateName": "Maharashtra",
+      "description": "Fast bowler known for yorkers."
+    },
+    {
+      "id": "4",
+      "playerId": 104,
+      "playerName": "MS Dhoni",
+      "jerseyNumber": 7,
+      "role": "Keeper",
+      "totalMatches": 350,
+      "teamName": "Chennai Super Kings",
+      "stateName": "Tamil Nadu",
+      "description": "Legendary wicket keeper and captain."
+    },
+    {
+      "id": "5",
+      "playerId": 105,
+      "playerName": "Hardik Pandya",
+      "jerseyNumber": 33,
+      "role": "All Rounder",
+      "totalMatches": 180,
+      "teamName": "Mumbai Indians",
+      "stateName": "Maharashtra",
+      "description": "Power hitter and medium pace bowler."
+    },
+    {
+      "playerId": "107",
+      "playerName": "Ravindra",
+      "jerseyNumber": "8",
+      "role": "All Rounder",
+      "totalMatches": "299",
+      "teamName": "Chennai Super Kings",
+      "stateName": "Tamil nadu",
+      "description": "An experienced all-rounder known for his exceptional fielding, left-arm spin bowling, and reliable batting.",
+      "id": "VporPXfiE2o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
